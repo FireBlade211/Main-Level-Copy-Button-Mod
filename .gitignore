@@ -11,6 +11,40 @@ CTestTestfile.cmake
 _deps
 CMakeUserPresets.json
 
+# Build folders
+build/
+build-*/
+/cmake-build-*/
+out/
+
+# Visual Studio Code
+.vscode/
+.history/
+*.code-workspace
+
+# Visual Studio
+.vs/
+
+# CLion
+.idea/
+
+# Zed
+.zed/
+
+# Sublime Text
+*.sublime-workspace
+
+# CMake presets
+CMakeUserPresets.json
+
+# MacOS
+.DS_Store/
+
+# Other
+.cache/
+__pycache__/
+
+
 # CLion
 #  JetBrains specific template is maintained in a separate JetBrains.gitignore that can
 #  be found at https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore

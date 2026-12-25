@@ -1,0 +1,25 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "player313858.main-level-copy-button",
+	"name": "Main Level Copy Button",
+	"version": "v1.0.0",
+	"developer": "Player313858",
+	"description": "Adds a Copy button to the main levels page",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	},
+	"links": {
+		"source": "https://github.com/FireBlade211/Main-Level-Copy-Button-Mod"
+	},
+	"issues": {
+		"info": "Report issues on the GitHub repository.",
+		"url": "https://github.com/FireBlade211/Main-Level-Copy-Button-Mod/issues/new/choose"
+	},
+	"tags": ["editor", "enhancement", "offline", "utility"]
+}
