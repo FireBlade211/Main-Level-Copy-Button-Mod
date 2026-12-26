@@ -8,6 +8,9 @@
  */
 using namespace geode::prelude;
 
+// Include utilities.
+#include "utils.h"
+
 /**
  * `$modify` lets you extend and modify GD's classes.
  * To hook a function in Geode, simply $modify the class
@@ -137,6 +140,13 @@ class $modify(MyLevelSelectLayer, LevelSelectLayer) {
 						auto newLevel = manager->createNewLevel();
 						newLevel->copyLevelInfo(level);
 
+						if (!convertGoldCoins(level, newLevel))
+						{
+							manager->deleteLevel(newLevel);
+							return;
+						}
+						
+						// Navigate to the level.
 						manager->gotoLevelPage(newLevel);
 					}
 				}
