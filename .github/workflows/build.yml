@@ -36,10 +36,11 @@ jobs:
     name: Merge
     runs-on: ubuntu-latest
     needs: [build]
-    if: always()
+    if: always() && !cancelled()
 
     steps:
       - uses: geode-sdk/build-geode-mod-docker/merge@v1
+        id: merge
         with:
           upload: ${{ github.event_name != 'release' }}
 
@@ -48,5 +49,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           RELEASE_TAG: ${{ github.event.release.tag_name }}
+          BUILD_OUTPUT: ${{ steps.merge.outputs.build-output }}
         run: |
-          gh release upload "$RELEASE_TAG" ./build/*.geode --clobber
+          gh release upload "$RELEASE_TAG" "$BUILD_OUTPUT"/*.geode --clobber
