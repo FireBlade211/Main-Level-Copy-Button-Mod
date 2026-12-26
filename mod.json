@@ -8,7 +8,7 @@
 	},
 	"id": "player313858.main-level-copy-button",
 	"name": "Main Level Copy Button",
-	"version": "v1.0.0",
+	"version": "v1.1.0",
 	"developer": "Player313858",
 	"description": "Adds a Copy button to the main levels page",
 	"dependencies": {
